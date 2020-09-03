@@ -3,4 +3,4 @@ Moe uses sqlite by default, but the underlying database code uses [sqlachemy](ht
 1. Track and album fields aren't defined with character limits.
 2. Support for the `regexp` operator used for regex queries.
 3. Parsing sqlalchemy `IntegrityError` exceptions.
-    * sqlalchemy throws an `IntegrityError` for multiple database errors such as failed unique constraints or foreign key constraints. Moe currently parses this error to throw a more specific exception, however, the `IntegrityError` error message is somewhat database-specific in format.
+    * sqlalchemy throws an `IntegrityError` for multiple database errors such as failed unique constraints or foreign key constraints. Moe currently parses this error to throw a more specific exception, but the `IntegrityError` error message is somewhat database-specific in format.
